@@ -14,4 +14,4 @@ We are no longer copy-pasting stuff from the west. Be it technical or business. 
 Initially, sign-up would be open to everyone. With enough early users, it will become a request-only community. It would help us to combat spam, increase accountability, and overall better quality discussion.
 
 ## epilogue
-I am aware of the negative connotations of the word `desi`. so why choose it? since the idea is of an HN from an indian perspective. The word hackernews has to be there and the TLD `.in` was not available. Thus it felt `desi` is the second-best bet. As a bonus it might help us with [Making it Stick](https://en.wikipedia.org/wiki/Made_to_Stick).
+I am aware of the negative connotations of the word `desi`. so why choose it? since the idea is of an HN from an Indian perspective. The word hackernews has to be there and the TLD `.in` was not available. Thus it felt `desi` is the second-best bet. As a bonus, it might help us with [Making it Stick](https://en.wikipedia.org/wiki/Made_to_Stick).
