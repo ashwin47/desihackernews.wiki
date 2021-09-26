@@ -1,5 +1,5 @@
 ## Motivation
-India is the second-biggest CS and startup ecosystem after the US. A third of the traffic to HN and [product hunt](https://www.alexa.com/siteinfo/producthunt.com) comes from this geography. In fact, that number is close to [50%](https://www.alexa.com/siteinfo/lobste.rs) for [Lobsters](https://lobste.rs/) (a niche computing-focused community) which this project is a fork of.
+India has the second-biggest CS and startup ecosystem after the US. A third of the traffic to HN and [product hunt](https://www.alexa.com/siteinfo/producthunt.com) comes from this geography. In fact, that number is close to [50%](https://www.alexa.com/siteinfo/lobste.rs) for [Lobsters](https://lobste.rs/) (a niche computing-focused community) which this project is a fork of.
 
 Yet, we do not have an India-centric community to have a high-quality discussion on these topics. Reddit has become a fragmented wasteland. Only India-specific subreddit which is worth your time is around polarised politics or memes.
 
